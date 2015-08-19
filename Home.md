@@ -5,6 +5,7 @@ Others are completely empty.
 
 Here's some "interesting" programs I've found:
 
-http://pcprog.towerofawesome.org/load=GyAGJDP8
-http://pcprog.towerofawesome.org/load=NdKp0gwf  The text says "OUT OF MY HOUSE"
-http://pcprog.towerofawesome.org/load=GyAGJDP8  No idea what this is supposed to be...
+http://pcprog.towerofawesome.org/?load=GyAGJDP8
+http://pcprog.towerofawesome.org/?load=NdKp0gwf  The text says "OUT OF MY HOUSE"
+http://pcprog.towerofawesome.org/?load=GyAGJDP8  No idea what this is supposed to be...
+http://pcprog.towerofawesome.org/?load=jXxnWxQ6  Here's a competent looking one titled "Drone Digger 2.0"
